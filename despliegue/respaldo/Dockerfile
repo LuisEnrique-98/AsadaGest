@@ -1,7 +1,7 @@
 # Contenedor de respaldos del servidor (Sprint 6a): la misma imagen de PostgreSQL 16 que usa la base
 # (pg_dump/pg_restore de la misma version) mas rclone, para copiar los respaldos a Google Drive,
 # OneDrive, almacenamiento S3 u otros destinos. Los scripts estan en scripts/respaldos/.
-FROM postgres:16
+FROM postgres:19
 
 # rclone oficial (la version de Debian es antigua). Se elige el binario segun la arquitectura del
 # servidor (amd64 o arm64).
